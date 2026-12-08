@@ -10,6 +10,8 @@ The participant’s letter is analyzed and divided into groups of words, then th
 
 ## Implementation
 
+![Image: Max Patch of Listen to you Letter](docs/images/listen_to_your_letter_maxpatch.png)
+
 ### System architecture
 
 The software is programmed in Max and JavaScript. The patch consists of three parts: the user input, the algorithmic composition system, and the synthesis engine.
